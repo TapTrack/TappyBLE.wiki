@@ -1,5 +1,14 @@
+# Guide
+[[Searching for Tappies|Home]]
+
+[[Connecting with Tappies|Home]]
+
+[[Communicating with Tappies|Home]]
+
 # TCMP
 [[TCMP Basics|TCMP-Basics]]
+
+[[Implementing Custom Command Families|Home]]
 ## Command Families
 [[System Family|System-Command-Family]]
 
