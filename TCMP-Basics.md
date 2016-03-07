@@ -76,6 +76,20 @@ Writes a single custom NDEF record to the tag. Takes three parameters - timeout,
 #### Get Library Version
 Request the version of the basic NFC command family the connected Tappy supports.
 ### Responses
+Several responses make use of a tag type parameter that enumerates the type of the tag.
+#### Basic NFC Error Response
+Uses the standard library error response format.
+#### Basic NFC Library Version Response
+Uses the standard command family version response format
+#### NDEF Found Response
+The Tappy has read a tag that contains NDEF data. Response contains the tag UUID, a [[tag type identifier byte|Tag-Type-Codes]], and the NDEF record.
+#### Scan Timeout Response
+Polling operation has timed out.
+#### Tag Found Response
+The Tappy has found a tag. Response contains the tag UUID and a [[tag type identifier byte|Tag-Type-Codes]].
+#### Tag Written Response
+The Tappy has written data to a tag. Response contains the tag UUID and a [[tag type identifier byte|Tag-Type-Codes]].
+
 ### Error Codes
 `0x01h` - Invalid parameter specified
 `0x02h` - RFU
