@@ -73,6 +73,8 @@ Instructs the Tappy to write a single text record NDEF message to a tag. Takes t
 Writes a single URI record to a tag. Takes four parameters - timeout, lock flag, uri code, and URI code. The URI code corresponds to an [[NDEF URI prefix code|NDEF-URI-Codes]].
 #### Write NDEF Custom Record
 Writes a single custom NDEF record to the tag. Takes three parameters - timeout, lock flag, and the custom message. The custom message should be the bytes of the NDEF record to write.
+#### Get Library Version
+Request the version of the basic NFC command family the connected Tappy supports.
 ### Responses
 ### Error Codes
 `0x01h` - Invalid parameter specified
