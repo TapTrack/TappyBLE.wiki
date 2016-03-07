@@ -3,7 +3,7 @@
 
 [[Searching for Tappies|Searching-for-Tappies]]
 
-[[Connecting with Tappies|Home]]
+[[Connecting to Tappies|Home]]
 
 [[Communicating with Tappies|Home]]
 
