@@ -1,7 +1,7 @@
 # TappyBLE Basics
 [[TappyBLE Fundamentals|TappyBLE-Fundamentals]]
 
-[[Searching for Tappies|Home]]
+[[Searching for Tappies|Searching-for-Tappies]]
 
 [[Connecting with Tappies|Home]]
 
