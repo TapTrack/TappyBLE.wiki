@@ -1,4 +1,4 @@
-# Guide
+# TappyBLE Basics
 [[Searching for Tappies|Home]]
 
 [[Connecting with Tappies|Home]]
