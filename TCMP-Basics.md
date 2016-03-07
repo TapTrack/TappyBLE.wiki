@@ -92,10 +92,17 @@ The Tappy has written data to a tag. Response contains the tag UUID and a [[tag 
 
 ### Error Codes
 `0x01h` - Invalid parameter specified
+
 `0x02h` - RFU
+
 `0x03h` - A polling error occurred. This indicates a hardware-level problem on the Tappy. If it is persistent, please record the error byte as well as the NFC status byte and contact TapTrack.
+
 `0x04h` - Too few parameters specified
+
 `0x05h` - NDEF message too large to fit on presented tag
+
 `0x06h` - Error creating NDEF content
+
 `0x07h` - Error writing NDEF content to tag
+
 `0x08h` - Error locking tag
