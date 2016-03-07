@@ -20,4 +20,4 @@ One does not need to hold the NFC permission in order to use the TappyBLE. Howev
 In addition to declaring it in your manifest, you must request the location permission at runtime. For details of how to request runtime permissions, please read the relevant section of the [Android Developer Guide](http://developer.android.com/training/permissions/requesting.html).
 
 # Enabling BLE
-As it is very common to turn off Bluetooth to save battery, it is very important to check to make sure Bluetooth  is enabled on the device. For details on how to do this, please read the 'Setting Up Bluetooth' section of the Bluetooth page on the [Android Developer Guide](http://developer.android.com/guide/topics/connectivity/bluetooth.html#SettingUp).
+As it is extremely common for users to turn off Bluetooth to improve their device's battery, it is very important to check to make sure Bluetooth is currently turned on. For details on how to do this, please read the 'Setting Up Bluetooth' section of the Bluetooth page on the [Android Developer Guide](http://developer.android.com/guide/topics/connectivity/bluetooth.html#SettingUp).
