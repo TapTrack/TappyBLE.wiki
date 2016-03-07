@@ -6,7 +6,7 @@ compile 'com.taptrack.tcmptappy:tappyble-scanner:0.2.0'
 ```
 
 # Setup
-This BLE scanner switches between the Lollipop (23+) BLE scanning APIs and the Jelly Bean (18+) depending on the version of Android the device is running. As such in addition to the BLUETOOTH and BLUETOOTH_ADMIN permissions, it requires the ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION runtime permission when used to scan for TappyBLE modules on Lollipop devices. Additionally, you should make sure that Bluetooth is available and turned on. If you attempt to start scanning when the Android device's Bluetooth adapter is turned off, the scanner will throw an `IllegalStateException`.
+This BLE scanner switches between the Lollipop (23+) BLE scanning APIs and the Jelly Bean (18+) depending on the version of Android the device is running. As such, in addition to the BLUETOOTH and BLUETOOTH_ADMIN permissions, scanning requires the ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION runtime permission when used on Android devices running Lollipop or later. You should also make sure that Bluetooth is available and turned on as the scanner will throw an `IllegalStateException` if you attempt to start a scan when Bluetooth is turned off.
 
 # Usage
 ````java
