@@ -10,7 +10,7 @@
 # TCMP
 [[TCMP Basics|TCMP-Basics]]
 
-[[Implementing Custom Command Families|Home]]
+[[Custom Command Families|Home]]
 ## Command Families
 [[System Family|System-Command-Family]]
 
