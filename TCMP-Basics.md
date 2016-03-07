@@ -14,4 +14,5 @@ Requests the version of the command family supported by this Tappy. A command fa
 
 ## Basic Command Families
 [[0x0000h: System|System-Command-Family]]
+
 [[0x0001h: Basic NFC|Basic-NFC-Command-Family]]
