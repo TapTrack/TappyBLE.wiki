@@ -5,12 +5,7 @@
 
 [[Simple Tappy Manager|Simple-Tappy-Manager]]
 
-
-# Advanced Tappy Communication
-
-[[Connecting to Tappies|Connecting-to-Tappies]]
-
-[[Communicating with Tappies|Home]]
+[[Advanced Tappy Management|Advanced-Tappy-Management]]
 
 # TCMP
 [[TCMP Basics|TCMP-Basics]]
