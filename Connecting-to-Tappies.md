@@ -1,8 +1,8 @@
-Before reading this section, it is advisable to develop a basic familiarity with how a `Service` is used on Android. If you are not familiar with how to use a `Service`, there is a [section of the Android Developer Guide dedicated to the topic](http://developer.android.com/guide/components/services.html).
+This tutorial covers direct use of the TappyBleCommunicationsService. This method of working with the TappyBLE SDK affords the greatest flexibility, but is fairly complicated to implement. It is suggested to check to make sure that you cannot modify the [[Simple-Tappy-Manager]] to fit your needs before proceeding. It is also recommended that you only take this approach if you are familiar with Services, multi-threaded programming, and interprocess communication via AIDL.
 
 # Gradle Dependencies
 ```groovy
-compile 'com.taptrack.tcmptappy:tappyble-service:0.2.0'
+compile "com.taptrack.tcmptappy:tappyble-service:${latestVersion}"
 ```
 
 # Setup
