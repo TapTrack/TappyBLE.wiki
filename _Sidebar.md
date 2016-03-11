@@ -1,4 +1,4 @@
-# TappyBLE
+# SDK Usage
 [[TappyBLE Fundamentals|TappyBLE-Fundamentals]]
 
 [[Searching for Tappies|Searching-for-Tappies]]
