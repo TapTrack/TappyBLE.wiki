@@ -1,4 +1,4 @@
-The TappyBLE is a Bluetooth Smart (aka Bluetooth Low Energy/BLE) connected NFC reader. So, while using it entails some knowledge of NFC, it is important to remember that from the Android-perspective, the TappyBLE is a BLE device, it is most important to think of it as a BLE device, not an NFC device. While this is relatively obvious, it has a significant impact on your application logic and what a logical application structure entails. This section provides an introduction to some of the Android BLE-specific issues as they impact the TappyBLE.
+The TappyBLE is a Bluetooth Smart (aka Bluetooth Low Energy/BLE) connected NFC reader. So, while using it entails some knowledge of NFC, it is important to remember that from the Android perspective, the TappyBLE is just another BLE device, not an NFC device. While this is relatively obvious, it has a significant impact on your application logic and what a logical application structure entails. This section provides an introduction to some of the Android BLE-specific issues as they impact the TappyBLE.
 
 # Device Requirements
 ## Android Version
