@@ -4,6 +4,26 @@ The Tappy Command Messaging Protocol (TCMP) is the communication protocol used t
 # Command Families
 Tappy Commands are grouped into families based off of their function. Command families are specified by a two-byte command family identifier. Within the command family, a single byte command/response code is used for identifying specific commands or responses. Note that command ids and response ids are independent -- thus, it is possible for a command family to specify command and response codes that overlap. Therefore, in order to correctly interpret a TCMP message, one must know whether the TCMP message is a _command_ set to the Tappy or a _response_ from the Tappy. Several built-in command families are described below; however, this specification is here for convenience and may be out of date relative to the official specification available from TapTrack directly.
 
+## Command Family Resolution
+Each command family is independent and there is no need to make use of command families your application does not care about. In order to resolve a command you have received, you should first must construct a RawTCMPMessage from the byte array and then make use of a `CommandFamilyResolver` to resolve it to a specific command type. By default, a `CommandFamilyResolver` does not have knowledge of any command families, so you must register an instance of `CommandFamily` corresponding to each command family your application cares about.
+```java
+CommandFamilyMessageResolver resolver = new CommandFamilyMessageResolver();
+{
+    resolver.registerCommandLibrary(new SystemLibrary());
+    resolver.registerCommandLibrary(new BasicNfcLibrary());
+    // etc
+}
+public TCMPMessage resolveCommand(TCMPMessage message) throws FamilyCodeNotSupported, 
+        CommandCodeNotSupportedException,MalformedPayloadException {
+    return resolver.resolveCommand(message);
+}
+public TCMPMessage resolveResponse(TCMPMessage message) throws FamilyCodeNotSupported, 
+        ResponseCodeNotSupportedException,MalformedPayloadException {
+    return resolver.resolveResponse(message);
+}
+```
+Note that you must call the appropriate resolve function as command codes and response codes are allowed to overlap. Additionally, CommandFamilyMessageResolver is threadsafe, so feel free to share one instance throughout your application.
+
 ## Universal Commands
 There are a couple of commands and responses supported by all families.
 ### Application-error
