@@ -119,7 +119,7 @@ Receiving responses requires two steps - first we must receive message followed 
         } 
     }
 ```
-Notice that this constructs a RawTCMPMessage. RawTCMPMessages are a basic type of TCMPMessage that are only used for parsing valid TCMP messages from byte arrays. If we wish to actually make sense of the payload, we must construct a `CommandFamilyMessageResolver` to resolve our message to the specific response that generated it.
+Notice that this constructs a RawTCMPMessage. RawTCMPMessages are a basic type of TCMPMessage that are only used for parsing valid TCMP messages from byte arrays. If we wish to actually make sense of the payload, we must construct a `CommandFamilyMessageResolver` to resolve our message to a specific response type.
 ```java
     CommandFamilyMessageResolver resolver = new CommandFamilyMessageResolver();
     {
