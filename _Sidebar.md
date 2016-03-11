@@ -5,10 +5,9 @@
 
 [[Simple Tappy Manager|Simple-Tappy-Manager]]
 
-[[Advanced Tappy Management|Advanced-Tappy-Management]]
-
-# TCMP
 [[TCMP Basics|TCMP-Basics]]
+
+[[Advanced Tappy Management|Advanced-Tappy-Management]]
 
 ## Command Families
 [[System Family|System-Command-Family]]
