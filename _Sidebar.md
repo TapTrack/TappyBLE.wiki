@@ -3,6 +3,11 @@
 
 [[Searching for Tappies|Searching-for-Tappies]]
 
+[[Simple Tappy Manager|Home]]
+
+
+# Advanced Tappy Communication
+
 [[Connecting to Tappies|Connecting-to-Tappies]]
 
 [[Communicating with Tappies|Home]]
