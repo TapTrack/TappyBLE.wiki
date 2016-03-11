@@ -1,4 +1,4 @@
-# TappyBLE Basics
+# TappyBLE
 [[TappyBLE Fundamentals|TappyBLE-Fundamentals]]
 
 [[Searching for Tappies|Searching-for-Tappies]]
