@@ -2,7 +2,7 @@ Managing the service that performs Tappy communication is a relatively complex a
 
 # Gradle Dependencies
 ```groovy
-compile 'com.taptrack.tcmptappy:tappyble-simplemanager:${latestVersion}'
+compile "com.taptrack.tcmptappy:tappyble-simplemanager:${latestVersion}"
 ```
 
 # Limitations
