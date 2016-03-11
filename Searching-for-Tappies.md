@@ -2,7 +2,7 @@ The TappyBLE connection and communication management section of the SDK are buil
 
 # Gradle Dependency
 ```groovy
-compile 'com.taptrack.tcmptappy:tappyble-scanner:{$latestVersion}'
+compile 'com.taptrack.tcmptappy:tappyble-scanner:${latestVersion}'
 ```
 
 # Setup
