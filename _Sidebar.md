@@ -5,7 +5,7 @@
 
 [[Simple Tappy Manager|Simple-Tappy-Manager]]
 
-[[TCMP Basics|TCMP-Basics]]
+[[Using TCMP|Using-TCMP]]
 
 [[Advanced Tappy Management|Advanced-Tappy-Management]]
 
