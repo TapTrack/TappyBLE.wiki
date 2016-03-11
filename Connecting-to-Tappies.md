@@ -76,3 +76,17 @@ interface IBleTappyServiceIPC {
     oneway void close();
 }
 ```
+
+Note that with the exception of `getTappyStatusSync`, most of the methods are marked as `oneway` as this interface is intended to be used asynchronously. In general you will want to define both a IBleTappyMessageCallback and IBleStatusCallback. The TappyBleCommunicationService only supports one message callback and one status callback at any given time and you should structure your code accordingly.
+
+# Managing Device Connections
+Once you have bound to the `TappyBleCommunicationService` and initialized your callbacks if desired, you need to  provide the service with a Tappy to connect to. There are two ways to do this `setConnectedDevices` and `connectDevice`. If you call `connectDevice`, the service will attempt to initiate a connection to the Tappy specified. If the Tappy is currently READY or in the process of connecting (CONNECTING or CONNECTED), the service will ignore your request. If you use `setConnectedDevices`, the service will first disconnect from all devices it is connected to which are not specified in the list followed by initiating a new connection will all devices in the list (assuming they are not already READY, CONNECTING, or CONNECTED). 
+
+# Communicating with Devices
+The byte arrays used for all of the communication methods are TCMPMessage packets (ie the result of tcmpMessage.toByteArray()). To send a message to all connected (or connecting) devices, use sendBroadcast. If a device is in the process of connecting, the message will be queued for transmission upon the device entering the READY state. In order to message a specific device, you must provide a ParcelableTappyBleDeviceDefinition corresponding to the TappyBLE you wish to send the message to. A ParcelableTappyBleDeviceDefinition can be acquired from any TappyBleDeviceDefinition by using ParcelableTappyBleDeviceDefinition's single-argument constructor. 
+
+In order to parse responses you should generate a RawTCMPMessage from the packet and pass it to a CommandFamilyResolver (see [[TCMP Basics|TCMP-Basics]]) for resolution to the appropriate response, if relevant.
+
+# Multi-Tappy Support
+The SDK itself places no limit on the number of Tappies that can be connected. However, the Android SDK puts limits on the number of BLE devices that can be connected (7 for API 19+, 4 for API 18). Additionally, the phone hardware has to support the number of connected devices. Parts of the Android BLE stack appear to be blocking, so multiple connections can occasionally experience reduced performance. In particular, if you attempt to connect to several devices simultaneously, the OS will attempt the connections sequentially. If one of the connections takes longer than usual, it will block subsequent connections from starting until it either times out or succeeds. 
+
