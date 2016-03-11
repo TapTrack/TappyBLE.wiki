@@ -2,7 +2,7 @@ The TappyBLE is a Bluetooth Smart (aka Bluetooth Low Energy/BLE) connected NFC r
 
 # Device Requirements
 ## Android Version
-Android introduced BLE support with version 4.3, which corresponds to API level 18 (JELLYBEAN_MR2). This SDK is not compatible with the BLE API Samsung included in some of their 4.2 devices. IF you intend to connect to multiple tappies, version 19+ support a maximum of 7 simultaneous connections while 18 only supports 4.
+Android introduced BLE support with version 4.3, which corresponds to API level 18 (JELLYBEAN_MR2). This SDK is not compatible with the BLE API Samsung included in some of their 4.2 devices. If you intend to connect to multiple Tappies, version 19+ supports a maximum of 7 simultaneous connections while 18 only supports 4.
 ## Hardware
 The device must support Bluetooth Smart/Bluetooth Low Energy. Note that this is not the same as supporting Bluetooth 4.0, some devices that support Bluetooth 4.0 and API 18+ do not support BLE (the Nexus 10 for instance). This requirement should be included in your `AndroidManifest.xml` as follows
 ```xml
