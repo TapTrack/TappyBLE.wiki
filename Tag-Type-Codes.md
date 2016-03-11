@@ -42,4 +42,4 @@ These codes are reported by the Tappy to identify the type of the tag it is comm
 
 `0x14h` - NTAG 216
 
-`0xFFh` - No tag. This should never be reported.
+`0xFFh` - No tag. This is only present for protocol format reasons and should never be reported.
