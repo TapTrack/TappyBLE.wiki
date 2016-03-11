@@ -1,4 +1,4 @@
-This tutorial covers direct use of the TappyBleCommunicationsService. This method of working with the TappyBLE SDK affords the greatest flexibility, but is fairly complicated to implement. It is suggested to check to make sure that you cannot modify the [[Simple-Tappy-Manager]] to fit your needs before proceeding. It is also recommended that you only take this approach if you are familiar with Services, multi-threaded programming, and interprocess communication via AIDL.
+This tutorial covers direct use of the TappyBleCommunicationsService. This method of working with the TappyBLE SDK affords the greatest flexibility, but is fairly complicated to implement. It is suggested to check to make sure that you cannot modify the [[Simple Tappy Manager|Simple-Tappy-Manager]] to fit your needs before proceeding. It is also recommended that you only take this approach if you are familiar with Services, multi-threaded programming, and interprocess communication via AIDL.
 
 # Gradle Dependencies
 ```groovy
