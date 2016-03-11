@@ -17,7 +17,7 @@ The service must first be declared in your `AndroidManifest`
 
 While the service supports usage as a bound service, it is recommended to instead use it as a started service that is communicated with via Intents in order to simplify managing the service lifecycle. First, we must define our `BroadcastReceiver` in order to receive communications from the service.
 ```java
-protected BroadcastReceiver tappyReceiver = new BroadcastReceiver() {
+    protected BroadcastReceiver tappyReceiver = new BroadcastReceiver() {
         @Override
         public void onReceive(Context context, Intent intent) {
             String action = intent.getAction();
@@ -111,14 +111,13 @@ To send a command, first we must construct an instance of the relevant TCMPMessa
 Receiving responses requires two steps - first we must receive message followed by resolving it to the actual response that was sent. In our BroadcastRecevier, we already have the code for performing the first step:
 ```java
     else if (action.equals(SimpleTappyManagerService.Intents.ACTION_TCMP_RECEIVED)) {
-                    // A message was received from the tappy
-                    try {
-                        TCMPMessage rawMessage = new RawTCMPMessage(intent.getByteArrayExtra(SimpleTappyManagerService.Intents.EXTRA_TCMP_BYTES));
-                        
-                    } catch (TCMPMessageParseException e) {
-                        Log.e(TAG, "TCMP error", e);
-                    } 
-                }
+        // A message was received from the tappy
+        try {
+            TCMPMessage rawMessage = new RawTCMPMessage(intent.getByteArrayExtra(SimpleTappyManagerService.Intents.EXTRA_TCMP_BYTES));    
+        } catch (TCMPMessageParseException e) {
+            Log.e(TAG, "TCMP error", e);
+        } 
+    }
 ```
 Notice that this constructs a RawTCMPMessage. RawTCMPMessages are a basic type of TCMPMessage that are only used for parsing valid TCMP messages from byte arrays. If we wish to actually make sense of the payload, we must construct a `CommandFamilyMessageResolver` to resolve our message to the specific response that generated it.
 ```java
