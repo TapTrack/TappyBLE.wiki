@@ -11,8 +11,8 @@ The simple manager only supports communicating with a single Tappy at a time and
 # Setup
 The service must first be declared in your `AndroidManifest`
 ```xml
-        <service android:name="com.taptrack.tcmptappy.tappy.ble.simplemanager.SimpleTappyManagerService"
-                 android:exported="false"/>
+<service android:name="com.taptrack.tcmptappy.tappy.ble.simplemanager.SimpleTappyManagerService"
+    android:exported="false"/>
 ```
 
 While the service supports usage as a bound service, it is recommended to instead use it as a started service that is communicated with via Intents in order to simplify managing the service lifecycle. First, we must define our `BroadcastReceiver` in order to receive communications from the service.
