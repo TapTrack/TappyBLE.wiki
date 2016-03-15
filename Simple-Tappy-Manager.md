@@ -6,7 +6,7 @@ compile "com.taptrack.tcmptappy:tappyble-simplemanager:${latestVersion}"
 ```
 
 # Limitations
-The simple manager only supports communicating with a single Tappy at a time and does not persist its connected Tappy, status, or any messages received. While persisting status or messages is relatively easily accomplished via extending the `SimpleTappyManagerService`, if you wish to support communicating with multiple Tappies, please see the advanced communication guides.
+The simple manager only supports communicating with a single Tappy at a time and does not persist its connected Tappy, status, or any messages received. While persisting status or messages is relatively easily accomplished via extending the `SimpleTappyManagerService`, if you wish to support communicating with multiple Tappies, please see the [[Advanced Tappy Management|Advanced-Tappy-Management]] guide.
 
 # Setup
 The service must first be declared in your `AndroidManifest`
