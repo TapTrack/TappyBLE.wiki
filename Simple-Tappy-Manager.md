@@ -79,7 +79,7 @@ With the BroadcastReceiver setup and the service defined, all that remains is to
         startService(intent);
     }
 ```
-At this point, the service will kick off the start the process of connecting to the Tappy, and you should start receiving status updates in your BroadcastReceiver. Usually this process is quite fast, but in unusual circumstances it can take up to a minute. Additionally, TappyBLE units will enter a power saving mode where they stop broadcasting after being left on for an extended period, so restarting the Tappy may be necessary. If you wish to disconnect you can do the following:
+At this point, the service will kick off the start the process of connecting to the Tappy, and you should start receiving status updates in your BroadcastReceiver. Usually this process is quite fast, but in unusual circumstances and on some devices, it can be very time consuming. Tappies with a firmware version prior to 0.38 will disable BLE advertising for power saving after several minutes. In order to connect to a Tappy that has entered this mode, you will need to power cycle the module. Tappies running firmware version 0.38 or higher will  advertise as long as they are in a disconnected state. 
 ```java
     protected void disconnect() {
         Intent intent = new Intent(SimpleTappyManagerService.Intents.ACTION_DISCONNECT);
