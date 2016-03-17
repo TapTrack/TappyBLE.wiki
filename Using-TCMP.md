@@ -32,7 +32,12 @@ Some sort of error occurred in command family-specific operation, all use the sa
 Requests the version of the command family supported by this Tappy. A command family version contains a single byte major version and a single byte minor version.
 
 
-## Basic Command Families
-[[0x0000h: System|System-Command-Family]]
+# Basic Command Families
 
-[[0x0001h: Basic NFC|Basic-NFC-Command-Family]]
+[0x0000h: System Command Family](https://github.com/TapTrack/System-Command-Family)
+
+[0x0001h: Basic NFC Command Family](https://github.com/TapTrack/BasicNfc-Command-Family)
+
+[0x0003h: MIFARE Classic Command Family](https://github.com/TapTrack/MifareClassic-Command-Family)
+
+[0x0004h: Type 4 Command Family](https://github.com/TapTrack/Type4-Command-Family)
