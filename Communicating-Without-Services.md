@@ -3,7 +3,7 @@ Communicating via either the SimpleTappyManager or a custom Tappy manager interf
 
 # Gradle Dependency
 ```groovy
-compile 'com.taptrack.tcmptappy:commlink-ble:${latestVersion}'
+compile "com.taptrack.tcmptappy:commlink-ble:${latestVersion}"
 ```
 
 # Usage
