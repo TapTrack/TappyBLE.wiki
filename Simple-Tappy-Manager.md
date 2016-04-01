@@ -1,4 +1,4 @@
-Managing the service that performs Tappy communication is a relatively complex and application-specific process; however, for certain use cases the SimpleTappyManager provided may be sufficient. If you are unfamiliar with communicating via Intents, it might be useful to read the Android [Intents and Intent Filters](http://developer.android.com/guide/components/intents-filters.html) guide as well as the [Service](http://developer.android.com/guide/components/services.html) guide if you are unfamiliar with them
+Managing the service that performs Tappy communication is a relatively complex and application-specific process; however, for certain use cases the SimpleTappyManager provided may be sufficient. If you are unfamiliar with communicating via Intents, it might be useful to read the Android [Intents and Intent Filters](http://developer.android.com/guide/components/intents-filters.html) guide as well as the [Service](http://developer.android.com/guide/components/services.html) guide if you are unfamiliar with them.
 
 # Gradle Dependencies
 ```groovy
