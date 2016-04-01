@@ -8,7 +8,8 @@ compile "com.taptrack.tcmptappy:commlink-ble:${latestVersion}"
 
 # Usage
 ```java
-TappyBleCommunicator communicator = new TappyBleCommunicator(context,deviceDefinition);
+TappyBleCommunicator communicator = 
+    new TappyBleCommunicator(context,deviceDefinition);
 //prepare to connect
 communicator.initialize();
 //connect to the tappy
