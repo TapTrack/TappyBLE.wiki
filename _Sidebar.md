@@ -9,6 +9,8 @@
 
 [[Advanced Tappy Management|Advanced-Tappy-Management]]
 
+[[Communicating Without Services|Communicating-Without-Services]]
+
 ## Command Families
 [[System Family|System-Command-Family]]
 
