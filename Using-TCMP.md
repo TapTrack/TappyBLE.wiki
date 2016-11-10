@@ -29,7 +29,7 @@ There are a couple of commands and responses supported by all families.
 ### Application-error
 Some sort of error occurred in command family-specific operation, all use the same format with an error code, error byte (`0x7F`), NFC controller status, and an optional English description of the error in ASCII. The error code is generally sufficient for determining the problem, the additional bytes are primarily used for internal debugging. 
 ### Family version 
-Requests the version of the command family supported by this Tappy. A command family version contains a single byte major version and a single byte minor version.  Note that the system command family does not have a version, the main firmware version is used instead. 
+Requests the version of the command family supported by this Tappy. A command family version contains a single byte major version and a single byte minor version.  Note that the system command family does not support a command that requests its version.  The system firmware version is intended to determine the features of the system command family. 
 
 ## Framing Errors
 Framing errors are not reported in the same fashion as application errors.  These errors are reported under the system command family however indicate the Tappy has detected a framing level error in the received frame.  Unlike application errors, framing errors don't use the response code `0x7F` but rather one that indicates the error as listed below.  There are no payload bytes included in framing errors.
