@@ -27,10 +27,17 @@ Note that you must call the appropriate resolve function as command codes and re
 ## Universal Commands
 There are a couple of commands and responses supported by all families.
 ### Application-error
-Some sort of error occurred in command family-specific operation, all use the same format with an error code, error byte, NFC controller status, and an optional English description of the error in ASCII. The error code is generally sufficient for determining the problem, the additional bytes are primarily used for internal debugging. Note that the System command family does not follow this standard.
+Some sort of error occurred in command family-specific operation, all use the same format with an error code, error byte ([0x7F]), NFC controller status, and an optional English description of the error in ASCII. The error code is generally sufficient for determining the problem, the additional bytes are primarily used for internal debugging. 
 ### Family version 
 Requests the version of the command family supported by this Tappy. A command family version contains a single byte major version and a single byte minor version.
 
+## Framing Errors
+Framing errors are not reported in the same fashion as application errors.  These errors are reported under the system command family however indicate that the Tappy has detected a framing level error and thus not reported as application errors.  The response code indicates the error as listed below with no payload bytes.  
+
+[0x01]-Invalid or improperly formatted message
+[0x02]-LCS (Length Checksum) error
+[0x03]-CRC error
+[0x04]-Bad length parameter
 
 # Basic Command Families
 
