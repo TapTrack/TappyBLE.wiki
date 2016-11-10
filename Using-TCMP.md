@@ -32,7 +32,7 @@ Some sort of error occurred in command family-specific operation, all use the sa
 Requests the version of the command family supported by this Tappy. A command family version contains a single byte major version and a single byte minor version.
 
 ## Framing Errors
-Framing errors are not reported in the same fashion as application errors.  These errors are reported under the system command family however indicate that the Tappy has detected a framing level error and thus not reported as application errors.  The response code indicates the error as listed below with no payload bytes.  
+Framing errors are not reported in the same fashion as application errors.  These errors are reported under the system command family however indicate the Tappy has detected a framing level error in the received frame.  Unlike application errors, framing errors don't use the response code `0x7F` but rather one that indicates the error as listed below.  There are no payload bytes included in framing errors.
 
 * `0x01`-Invalid or improperly formatted message
 * `0x02`-LCS (Length Checksum) error
